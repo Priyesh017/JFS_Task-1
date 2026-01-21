@@ -1,11 +1,12 @@
 /*
+Problem Statement:
 Write down the program to reverse the given number using loops
 */
 
 import java.util.Scanner;
 
-public class ReverseNumber {
-    public static void reverseNumber() {
+public class NumberReverser {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the number to be reversed: ");
         int inputNumber = sc.nextInt();

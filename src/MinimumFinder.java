@@ -1,11 +1,12 @@
 /*
+Problem Statement:
 Write a java program to find the smallest number among three numbers
 */
 
 import java.util.Scanner;
 
-public class SmallestNumber {
-    public static void smallestNumber() {
+public class MinimumFinder {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter three numbers: ");
         int firstNumber = sc.nextInt();

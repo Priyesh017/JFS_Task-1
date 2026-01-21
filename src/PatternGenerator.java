@@ -1,4 +1,5 @@
 /*
+Problem Statement:
 Write a program to print below pattern -> i and j and k => 5
 5 5 5 5 5
 5 4 4 4 4
@@ -9,8 +10,8 @@ Write a program to print below pattern -> i and j and k => 5
 
 import java.util.Scanner;
 
-public class Pattern {
-    public static void pattern() {
+public class PatternGenerator {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the number of terms: ");
         int term = sc.nextInt();

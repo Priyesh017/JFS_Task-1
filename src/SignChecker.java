@@ -1,11 +1,12 @@
 /*
+Problem Statement:
 Write a program that find a given number is negative or positive
 */
 
 import java.util.Scanner;
 
-public class PositiveNegativeNumber {
-    public static void positiveNegativeNumber() {
+public class SignChecker {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the number: ");
         int inputNumber = sc.nextInt();

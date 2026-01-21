@@ -1,4 +1,5 @@
 /*
+Problem Statement:
 Write a java program that takes the purchase amount as input and
 calculates the final payable amount after applying the discount
 1. If the purchase amount is less than 500, no discount is applied
@@ -8,8 +9,8 @@ calculates the final payable amount after applying the discount
 
 import java.util.Scanner;
 
-public class DiscountApplication {
-    public static void discountApplication() {
+public class DiscountCalculator {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the purchase amount: ");
         double purchaseAmount = sc.nextDouble();
